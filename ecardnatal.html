@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>E-Card Natal — Oryza</title>
+
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500&display=swap');
+
+  *{
+    box-sizing:border-box;
+    margin:0;
+    padding:0;
+  }
+
+  body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#b00000,#ff2f2f);
+    font-family:'Poppins',sans-serif;
+    overflow:hidden;
+  }
+
+  /* Snow */
+  .snow{
+    position:fixed;
+    top:-10px;
+    color:white;
+    animation: fall linear infinite;
+    opacity:0.8;
+    pointer-events:none;
+  }
+
+  @keyframes fall{
+    to{
+      transform:translateY(110vh);
+    }
+  }
+
+  .card{
+    background:white;
+    max-width:420px;
+    padding:30px 25px;
+    border-radius:20px;
+    text-align:center;
+    box-shadow:0 20px 40px rgba(0,0,0,.25);
+    animation:fadeIn 1.2s ease;
+  }
+
+  @keyframes fadeIn{
+    from{opacity:0; transform:scale(.95);}
+    to{opacity:1; transform:scale(1);}
+  }
+
+  .title{
+    font-family:'Playfair Display',serif;
+    color:#b00000;
+    font-size:28px;
+    margin-bottom:10px;
+  }
+
+  .subtitle{
+    color:#444;
+    font-size:14px;
+    margin-bottom:20px;
+  }
+
+  .message{
+    font-size:14px;
+    color:#333;
+    line-height:1.6;
+    margin-bottom:20px;
+  }
+
+  .verse{
+    background:#ffe5e5;
+    border-left:4px solid #b00000;
+    padding:15px;
+    font-size:13px;
+    font-style:italic;
+    color:#600;
+    margin-bottom:20px;
+    border-radius:10px;
+  }
+
+  .from{
+    font-weight:500;
+    color:#b00000;
+    margin-top:10px;
+  }
+
+  .footer{
+    font-size:12px;
+    color:#777;
+    margin-top:15px;
+  }
+
+  .ornament{
+    font-size:28px;
+    margin-bottom:10px;
+  }
+</style>
+</head>
+
+<body>
+
+<!-- Snow -->
+<script>
+  for(let i=0;i<40;i++){
+    let snow=document.createElement("div");
+    snow.className="snow";
+    snow.innerHTML="❄";
+    snow.style.left=Math.random()*100+"vw";
+    snow.style.animationDuration=3+Math.random()*5+"s";
+    snow.style.fontSize=10+Math.random()*20+"px";
+    document.body.appendChild(snow);
+  }
+</script>
+
+<div class="card">
+  <div class="ornament">🎄✨</div>
+
+  <div class="title">Selamat Natal</div>
+  <div class="subtitle">Dengan kasih dan sukacita Natal</div>
+
+  <div class="message">
+    Shalom sahabat-sahabatku 🤍<br><br>
+    Di momen Natal yang penuh damai ini, aku mengucap syukur atas setiap kebersamaan, tawa,
+    dan cerita yang kita lalui bersama.<br><br>
+    Dengan rendah hati, aku memohon maaf apabila selama ini terdapat perkataan,
+    sikap, maupun perbuatan yang kurang berkenan di hati kalian.
+    Kiranya kasih Natal memulihkan, menguatkan, dan mempererat persaudaraan kita.
+  </div>
+
+  <div class="verse">
+    “Kemuliaan bagi Allah di tempat yang mahatinggi dan damai sejahtera di bumi
+    di antara manusia yang berkenan kepada-Nya.”<br>
+    <b>— Lukas 2:14</b>
+  </div>
+
+  <div class="from">
+    Salam hangat,<br>
+    <b>Oryza</b><br>
+    Sahabat kalian 🎁
+  </div>
+
+  <div class="footer">
+    ✨ Natal membawa terang, kasih, dan pengharapan ✨
+  </div>
+</div>
+
+</body>
+</html>
